@@ -614,7 +614,7 @@ export function ObraQuotesTab({
                               <Pencil className="h-4 w-4" />
                             </Button>
                           )}
-                          {canWrite && (status === "aberto" || status === "recusada") && (
+                          {canWrite && (status === "aberto" || status === "recusada" || status === "cancelada") && (
                             <Button
                               variant="ghost"
                               size="icon"
